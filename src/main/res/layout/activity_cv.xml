@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_cv_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/imgProfile"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:background="@drawable/circle_mask"
+            android:clipToOutline="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/foto" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Devanida Ratna Adiningrum"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="center"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Undergraduate IT Student ‘24"
+            android:fontFamily="@font/poppins_medium"
+
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginBottom="2dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:fontFamily="@font/poppins_medium"
+            android:text="5 Yrs Digital Art Freelancer"
+            android:textColor="@android:color/white"
+            android:textSize="12sp" />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About Me"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="left"
+            android:layout_marginTop="1dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="14dp"
+            app:cardBackgroundColor="#33007099"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="127dp"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="@font/poppins_medium"
+                    android:text="I am an IT undergraduate with five years of experience as a freelance digital artist. My work centers on visual storytelling and transforming ideas into purposeful, impactful designs. Through this journey, I have developed strong discipline, adaptability, and attention to detail, aiming to create solutions that balance functionality and aesthetics."
+                    android:textColor="@android:color/white"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Education"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="left"
+            android:layout_marginTop="1dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#33007099"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:padding="16dp"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:text="2021 - 2024"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="14sp"
+                    android:layout_marginTop="5dp"/>
+
+                <View
+                    android:layout_width="94dp"
+                    android:layout_height="1dp"
+                    android:background="@android:color/white"
+                    android:layout_marginVertical="6dp"/>
+
+                <TextView
+                    android:text="Universitas Brawijaya | Information Technology Undergraduate Program"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="10sp"
+                    android:layout_marginTop="-2dp"
+                    android:layout_marginBottom="2dp"/>
+
+                <TextView
+                    android:text="2018 - 2021"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="14sp"
+                    android:layout_marginTop="5dp"/>
+
+                <View
+                    android:layout_width="94dp"
+                    android:layout_height="1dp"
+                    android:background="@android:color/white"
+                    android:layout_marginVertical="6dp"/>
+                <TextView
+                    android:text="SMAN 1 Batu | Mathematics and Natural Science Major"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="10sp"
+                    android:layout_marginTop="-2dp"
+                    android:layout_marginBottom="2dp"/>
+
+                <TextView
+                    android:text="2018 - 2021"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="14sp"
+                    android:layout_marginTop="5dp"/>
+
+                <View
+                    android:layout_width="94dp"
+                    android:layout_height="1dp"
+                    android:background="@android:color/white"
+                    android:layout_marginVertical="6dp"/>
+
+                <TextView
+                    android:text="SMPN 1 Batu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="10sp"
+                    android:layout_marginTop="-2dp"
+                    android:layout_marginBottom="1dp"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Experience and Achievements"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="left"
+            android:layout_marginTop="1dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#33007099"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:padding="16dp"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:text="2026"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="14sp"
+                    android:layout_marginTop="5dp"/>
+
+                <View
+                    android:layout_width="94dp"
+                    android:layout_height="1dp"
+                    android:background="@android:color/white"
+                    android:layout_marginVertical="6dp"/>
+
+                <TextView
+                    android:text="• 5 Years in digital art field and business\n• Starting journey - POROS Filkom UB\n• Starting journey - Raion Community\n• Starting journey - Advanced Programming SI’25 Assistant Practicuum"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/white"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textSize="10sp"
+                    android:layout_marginTop="-2dp"
+                    android:layout_marginBottom="2dp"/>
+
+                <TextView
+                    android:text="2023"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="14sp"
+                    android:layout_marginTop="5dp"/>
+
+                <View
+                    android:layout_width="94dp"
+                    android:layout_height="1dp"
+                    android:background="@android:color/white"
+                    android:layout_marginVertical="6dp"/>
+                <TextView
+                    android:text="• Miracle in Town Event Speech Moderator - Batu City Cable Car Tourism Project with Doppelmayr Austria\n• 1st Place Regional FLS2N Digital Comic Competition, Batu City\n• Head of Digital Comic Club - SMAN 1 Batu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="10sp"
+                    android:layout_marginTop="-2dp"
+                    android:layout_marginBottom="2dp"/>
+
+                <TextView
+                    android:text="2020"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="14sp"
+                    android:layout_marginTop="5dp"/>
+
+                <View
+                    android:layout_width="94dp"
+                    android:layout_height="1dp"
+                    android:background="@android:color/white"
+                    android:layout_marginVertical="6dp"/>
+
+                <TextView
+                    android:text="• 2nd Place Regional English Speech Competition, Batu City\n• 2nd Place Regional Academic Quiz Competition, Batu City\n• Vice President of Student Council - SMPN 1 Batu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="10sp"
+                    android:layout_marginTop="-2dp"
+                    android:layout_marginBottom="1dp"/>
+
+                <TextView
+                    android:text="2019"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="14sp"
+                    android:layout_marginTop="5dp"/>
+
+                <View
+                    android:layout_width="94dp"
+                    android:layout_height="1dp"
+                    android:background="@android:color/white"
+                    android:layout_marginVertical="6dp"/>
+
+                <TextView
+                    android:text="• Treasurer of Student Council - SMPN 1 Batu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="10sp"
+                    android:layout_marginTop="-2dp"
+                    android:layout_marginBottom="1dp"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginTop="12dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginEnd="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Skills"
+                    android:textColor="@android:color/white"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/poppins_bold"/>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#33007099"
+                    android:layout_marginTop="2dp">
+
+                    <LinearLayout
+                        android:padding="16dp"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/poppins_medium"
+                            android:text="• UI/UX Design\n• 2D Illustration\n• Front End Development\n• Graphic Design"
+                            android:textColor="@android:color/white"
+                            android:textSize="12sp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Tool Skills"
+                    android:textColor="@android:color/white"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/poppins_bold"/>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#33007099"
+                    android:layout_marginTop="2dp">
+
+                    <LinearLayout
+                        android:padding="16dp"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/poppins_medium"
+                            android:text="• Figma\n• Clip Studio Paint\n• Adobe Illustrator\n• Canva"
+                            android:textColor="@android:color/white"
+                            android:textSize="12sp"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Language Proficiency"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:fontFamily="@font/poppins_bold"
+            android:layout_marginTop="12dp"/>
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#33007099"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:padding="16dp"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+
+                <TextView
+                    android:text="• English - Advanced\n• Indonesia - Native\n• Japanese - Beginner"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:textColor="@android:color/white"
+                    android:textSize="10sp"
+                    android:layout_marginTop="-2dp"
+                    android:layout_marginBottom="1dp"/>
+
+
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView
+            android:id="@+id/btnLinkedinCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#33007099"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground">
+
+            <LinearLayout
+                android:padding="6dp"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="More About Me"
+                    android:textColor="@android:color/white"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/poppins_bold"
+                    android:gravity="center"
+                    android:layout_marginTop="1dp"/>
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins_medium"
+            android:text="Devanida Ratna A. | TI-C | 245150700111043"
+            android:textColor="#71A1C8"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginBottom="2dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins_medium"
+            android:text="Pemrograman Aplikasi Mobile"
+            android:textColor="#71A1C8"
+            android:textSize="10sp"
+            android:gravity="center"
+            android:layout_marginBottom="2dp"/>
+
+
+
+    </LinearLayout>
+
+
+</ScrollView>

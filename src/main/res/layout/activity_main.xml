@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_page1">
+
+
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="130dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:contentDescription="Logo Kupunya CV"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imgHero"
+        android:layout_width="408dp"
+        android:layout_height="421dp"
+        android:layout_marginTop="88dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/iniaset"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.333"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="336dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="36dp"
+        android:layout_marginTop="460dp"
+        android:fontFamily="@font/poppins_bold"
+        android:text="Eksplor Riwayat Produktivitasku"
+        android:textAlignment="center"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/subtitleText"
+        android:layout_width="336dp"
+        android:layout_height="wrap_content"
+        android:text="Semua informasi terkait pendidikan dan pencapaian, persiapan jenjang karirku"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins_regular"
+        android:textAlignment="center"
+        app:layout_constraintTop_toBottomOf="@id/titleText"
+        android:layout_marginTop="7dp"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="42dp" />
+
+
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnViewCV"
+        android:layout_width="172dp"
+        android:layout_height="49dp"
+        android:layout_marginStart="132dp"
+        android:layout_marginTop="608dp"
+        android:text="Lihat CV"
+        android:textColor="#65ACC2"
+        android:textSize="22sp"
+        android:fontFamily="@font/poppins_semibold"
+
+        app:backgroundTint="@null"
+        android:background="@drawable/btn_round"
+
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:layout_width="336dp"
+        android:layout_height="wrap_content"
+        android:text="Devanida Ratna A. | TI-C | 245150700111043"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins_regular"
+        android:textAlignment="center"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="841dp"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="46dp" />
+
+    <TextView
+        android:layout_width="336dp"
+        android:layout_height="wrap_content"
+        android:text="Pemrograman Aplikasi Mobile"
+        android:textColor="#FFFFFF"
+        android:textSize="9sp"
+        android:fontFamily="@font/poppins_regular"
+        android:textAlignment="center"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="862dp"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="46dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
